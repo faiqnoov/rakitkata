@@ -745,7 +745,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 
 **Phase 0 — Baseline**
 - [x] T001 Inspect repository and verify environment
-- [ ] T002 Add Astro type-checking command
+- [x] T002 Add Astro type-checking command
 - [ ] T003 Update README for RakitKata
 
 **Phase 1 — Design System Foundation**
