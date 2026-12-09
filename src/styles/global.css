@@ -84,3 +84,97 @@
     }
   }
 }
+
+/* Long-form prose styling shared by portfolio detail and article pages */
+.prose-rakitkata {
+  color: var(--color-charcoal);
+  font-size: 1rem;
+  line-height: 1.75;
+  max-width: var(--container-prose);
+}
+
+.prose-rakitkata > * + * {
+  margin-top: 1.25rem;
+}
+
+.prose-rakitkata h2 {
+  margin-top: 2.25rem;
+  font-size: var(--text-heading);
+  line-height: var(--text-heading--line-height);
+  letter-spacing: var(--text-heading--letter-spacing);
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.prose-rakitkata h3 {
+  margin-top: 1.75rem;
+  font-size: var(--text-subheading);
+  line-height: var(--text-subheading--line-height);
+  letter-spacing: var(--text-subheading--letter-spacing);
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.prose-rakitkata ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.prose-rakitkata ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+}
+
+.prose-rakitkata li + li {
+  margin-top: 0.4rem;
+}
+
+.prose-rakitkata blockquote {
+  border-left: 3px solid var(--color-brand);
+  background-color: var(--color-white);
+  padding: 0.875rem 1.125rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.prose-rakitkata code:not(pre code) {
+  background-color: var(--color-surface);
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+}
+
+.prose-rakitkata pre {
+  overflow-x: auto;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  padding: 1rem 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.prose-rakitkata table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.prose-rakitkata th,
+.prose-rakitkata td {
+  border: 1px solid color-mix(in srgb, var(--color-charcoal) 15%, transparent);
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+}
+
+.prose-rakitkata th {
+  background-color: var(--color-surface);
+  font-weight: 600;
+}
+
+.prose-rakitkata a {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

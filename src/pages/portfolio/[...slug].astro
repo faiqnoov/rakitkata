@@ -1,0 +1,101 @@
+---
+import { ArrowLeft } from '@lucide/astro';
+import { render, type CollectionEntry } from 'astro:content';
+import FinalCTA from '../../components/sections/FinalCTA.astro';
+import Container from '../../components/ui/Container.astro';
+import { services, type ServiceId } from '../../data/services';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatDateId, getPublishedPortfolioEntries } from '../../lib/utils';
+
+export async function getStaticPaths() {
+  const entries = await getPublishedPortfolioEntries();
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'portfolio'>;
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+
+const serviceLabels = Object.fromEntries(services.map((s) => [s.id, s.title])) as Record<
+  ServiceId,
+  string
+>;
+---
+
+<BaseLayout title={`${entry.data.title} — Portfolio RakitKata`} description={entry.data.description}>
+  <article class="py-12 sm:py-16">
+    <Container>
+      <div class="max-w-[var(--container-prose)]">
+        <a
+          href="/portfolio/"
+          class="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-brand transition-colors hover:text-charcoal"
+        >
+          <ArrowLeft class="h-4 w-4" aria-hidden="true" />
+          <span>Kembali ke Portfolio</span>
+        </a>
+
+        <header class="mt-6 border-b border-charcoal/12 pb-6">
+          <div class="flex flex-wrap items-center gap-3 text-xs">
+            <span class="font-semibold text-brand uppercase tracking-wider">
+              {serviceLabels[entry.data.service]}
+            </span>
+            <span class="rounded-sm border border-charcoal/15 bg-white px-2.5 py-0.5 font-medium text-charcoal">
+              {entry.data.projectType === 'concept' ? 'Concept Project' : 'Client Project'}
+            </span>
+            {
+              entry.data.publishedDate && (
+                <time datetime={entry.data.publishedDate.toISOString()} class="text-charcoal/70">
+                  {formatDateId(entry.data.publishedDate)}
+                </time>
+              )
+            }
+          </div>
+
+          <h1
+            class="mt-4 text-[length:var(--text-display)] leading-[var(--text-display--line-height)] font-bold tracking-[var(--text-display--letter-spacing)] text-charcoal"
+          >
+            {entry.data.title}
+          </h1>
+
+          <p class="mt-4 text-base leading-relaxed text-charcoal/80 sm:text-lg">
+            {entry.data.description}
+          </p>
+
+          {
+            entry.data.tags.length > 0 && (
+              <ul class="mt-4 flex flex-wrap gap-2">
+                {entry.data.tags.map((tag) => (
+                  <li class="rounded-sm bg-surface px-2.5 py-1 text-xs font-medium text-charcoal/85">
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            )
+          }
+        </header>
+
+        {
+          entry.data.projectType === 'concept' && (
+            <div class="mt-6 rounded-sm border border-brand/25 bg-surface/60 px-4 py-3 text-sm text-charcoal">
+              <strong class="font-semibold text-brand">Concept Project / Illustrative Sample:</strong>{' '}
+              Proyek ini adalah contoh ilustratif fiktif yang disusun untuk menunjukkan struktur,
+              kejelasan bahasa, dan standar dokumentasi RakitKata.
+            </div>
+          )
+        }
+
+        <div class="prose-rakitkata mt-8">
+          <Content />
+        </div>
+      </div>
+    </Container>
+  </article>
+
+  <FinalCTA />
+</BaseLayout>
