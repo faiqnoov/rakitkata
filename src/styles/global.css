@@ -1,1 +1,53 @@
 @import "tailwindcss";
+
+@theme {
+  /* Brand color tokens (PLAN.md §6.2) */
+  --color-ivory: #F7F6F1;
+  --color-brand: #263D32;
+  --color-charcoal: #252923;
+  /* Accent (#D8A16D) has 2.10:1 contrast on ivory — use only for small highlights
+     and restrained decorative accents, never for long body text on light backgrounds. */
+  --color-accent: #D8A16D;
+  --color-surface: #E9E7DF;
+  --color-white: #FFFFFF;
+
+  /* Layout & corner radius tokens (PLAN.md §6.4: max-width ~1200px, radius 8px–16px) */
+  --container-content: 75rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    min-height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
