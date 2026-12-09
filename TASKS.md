@@ -772,7 +772,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T022 Assemble homepage and metadata
 
 **Phase 3 — Content Collections**
-- [ ] T023 Blog and portfolio collections
+- [x] T023 Blog and portfolio collections
 - [ ] T024 Content query helpers
 - [ ] T025 Three illustrative portfolio samples
 
