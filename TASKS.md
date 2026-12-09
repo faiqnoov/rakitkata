@@ -777,7 +777,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T025 Three illustrative portfolio samples
 
 **Phase 4 — Core Inner Pages (P1)**
-- [ ] T026 Services page
+- [x] T026 Services page
 - [ ] T027 Portfolio index
 - [ ] T028 Portfolio detail
 - [ ] T029 Contact page
