@@ -778,7 +778,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 
 **Phase 4 — Core Inner Pages (P1)**
 - [x] T026 Services page
-- [ ] T027 Portfolio index
+- [x] T027 Portfolio index
 - [ ] T028 Portfolio detail
 - [ ] T029 Contact page
 - [ ] T030 Contact form *(Conditional: D5)*
