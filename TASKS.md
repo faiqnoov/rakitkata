@@ -780,7 +780,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T026 Services page
 - [x] T027 Portfolio index
 - [x] T028 Portfolio detail
-- [ ] T029 Contact page
+- [x] T029 Contact page
 - [ ] T030 Contact form *(Conditional: D5)*
 - [ ] T031 404 page
 
