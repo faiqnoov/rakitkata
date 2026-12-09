@@ -762,7 +762,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 **Phase 2 — Homepage (P0)**
 - [x] T013 Homepage content data files
 - [x] T014 Hero
-- [ ] T015 Problem & Solution
+- [x] T015 Problem & Solution
 - [ ] T016 Services Overview + ServiceCard
 - [ ] T017 Documentation Showcase
 - [ ] T018 Working Process
