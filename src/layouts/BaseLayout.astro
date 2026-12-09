@@ -1,5 +1,7 @@
 ---
 import { Font } from 'astro:assets';
+import Footer from '../components/layout/Footer.astro';
+import Navbar from '../components/layout/Navbar.astro';
 import { siteConfig } from '../lib/site';
 import '../styles/global.css';
 
@@ -75,12 +77,12 @@ const imageUrl = image
       Langsung ke konten utama
     </a>
 
-    <slot name="header" />
+    <Navbar />
 
     <main id="main" tabindex="-1">
       <slot />
     </main>
 
-    <slot name="footer" />
+    <Footer />
   </body>
 </html>

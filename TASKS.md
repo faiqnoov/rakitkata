@@ -755,7 +755,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T007 Central site configuration
 - [x] T008 BaseLayout with SEO head
 - [x] T009 Navbar with responsive navigation
-- [ ] T010 Footer
+- [x] T010 Footer
 - [ ] T011 Core UI primitives
 - [ ] T012 Lucide icons (on first need)
 
