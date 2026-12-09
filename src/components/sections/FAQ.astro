@@ -1,0 +1,39 @@
+---
+import { ChevronDown } from '@lucide/astro';
+import { faqItems } from '../../data/faq';
+import Container from '../ui/Container.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+---
+
+<section class="border-t border-charcoal/10 py-16 sm:py-20">
+  <Container>
+    <div class="grid gap-10 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <SectionHeading
+          eyebrow="FAQ"
+          title="Pertanyaan yang Sering Diajukan"
+          intro="Jawaban singkat mengenai cara kerja, format dokumentasi, dan hal-hal yang perlu diketahui sebelum memulai."
+        />
+      </div>
+
+      <div class="space-y-3 lg:col-span-7">
+        {
+          faqItems.map((item) => (
+            <details class="group rounded-sm border border-charcoal/12 bg-white">
+              <summary class="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-left text-base font-semibold text-charcoal transition-colors hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
+                <span>{item.question}</span>
+                <ChevronDown
+                  class="h-5 w-5 shrink-0 text-brand transition-transform duration-200 group-open:rotate-180"
+                  aria-hidden="true"
+                />
+              </summary>
+              <div class="border-t border-charcoal/10 px-5 py-4 text-sm leading-relaxed text-charcoal/80">
+                {item.answer}
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </Container>
+</section>
