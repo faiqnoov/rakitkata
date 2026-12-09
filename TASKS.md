@@ -768,7 +768,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T018 Working Process
 - [x] T019 Ideal Clients
 - [x] T020 FAQ
-- [ ] T021 Final CTA
+- [x] T021 Final CTA
 - [ ] T022 Assemble homepage and metadata
 
 **Phase 3 — Content Collections**
