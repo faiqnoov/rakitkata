@@ -757,7 +757,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T009 Navbar with responsive navigation
 - [x] T010 Footer
 - [x] T011 Core UI primitives
-- [ ] T012 Lucide icons (on first need)
+- [x] T012 Lucide icons (on first need)
 
 **Phase 2 — Homepage (P0)**
 - [ ] T013 Homepage content data files
