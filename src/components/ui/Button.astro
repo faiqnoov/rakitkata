@@ -1,0 +1,49 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+export interface Props {
+  variant?: 'primary' | 'secondary' | 'outline';
+  size?: 'md' | 'lg';
+  href?: string;
+  type?: HTMLAttributes<'button'>['type'];
+  class?: string;
+  ariaLabel?: string;
+}
+
+const {
+  variant = 'primary',
+  size = 'md',
+  href,
+  type = 'button',
+  class: className,
+  ariaLabel,
+} = Astro.props;
+
+const baseClasses =
+  'inline-flex items-center justify-center gap-2 rounded-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand';
+
+const sizeClasses: Record<NonNullable<Props['size']>, string> = {
+  md: 'min-h-11 px-5 py-2.5 text-sm',
+  lg: 'min-h-12 px-6 py-3 text-base',
+};
+
+const variantClasses: Record<NonNullable<Props['variant']>, string> = {
+  primary: 'bg-brand text-white hover:bg-charcoal',
+  secondary: 'bg-surface text-charcoal hover:bg-charcoal/10',
+  outline: 'border border-brand/30 bg-white text-brand hover:border-brand hover:bg-surface/50',
+};
+
+const classes = [baseClasses, sizeClasses[size], variantClasses[variant], className];
+---
+
+{
+  href ? (
+    <a href={href} aria-label={ariaLabel} class:list={classes}>
+      <slot />
+    </a>
+  ) : (
+    <button type={type} aria-label={ariaLabel} class:list={classes}>
+      <slot />
+    </button>
+  )
+}

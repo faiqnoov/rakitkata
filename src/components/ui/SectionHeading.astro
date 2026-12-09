@@ -1,0 +1,35 @@
+---
+export interface Props {
+  eyebrow?: string;
+  title: string;
+  intro?: string;
+  as?: 'h1' | 'h2' | 'h3';
+  class?: string;
+}
+
+const { eyebrow, title, intro, as: HeadingTag = 'h2', class: className } = Astro.props;
+---
+
+<div class:list={['max-w-2xl', className]}>
+  {
+    eyebrow && (
+      <p class="text-[length:var(--text-eyebrow)] leading-[var(--text-eyebrow--line-height)] font-semibold tracking-[var(--text-eyebrow--letter-spacing)] text-brand uppercase">
+        {eyebrow}
+      </p>
+    )
+  }
+  <HeadingTag
+    class:list={[
+      'font-bold text-charcoal',
+      eyebrow ? 'mt-2' : undefined,
+      HeadingTag === 'h1'
+        ? 'text-[length:var(--text-display)] leading-[var(--text-display--line-height)] tracking-[var(--text-display--letter-spacing)]'
+        : HeadingTag === 'h2'
+          ? 'text-[length:var(--text-heading)] leading-[var(--text-heading--line-height)] tracking-[var(--text-heading--letter-spacing)]'
+          : 'text-[length:var(--text-subheading)] leading-[var(--text-subheading--line-height)] tracking-[var(--text-subheading--letter-spacing)]',
+    ]}
+  >
+    {title}
+  </HeadingTag>
+  {intro && <p class="mt-4 text-base leading-relaxed text-charcoal/80">{intro}</p>}
+</div>
