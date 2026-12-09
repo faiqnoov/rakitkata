@@ -782,7 +782,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T028 Portfolio detail
 - [x] T029 Contact page
 - [x] T030 Contact form *(Conditional: D5)*
-- [ ] T031 404 page
+- [x] T031 404 page
 
 **Phase 5 — Secondary Pages (P2)**
 - [ ] T032 About page
