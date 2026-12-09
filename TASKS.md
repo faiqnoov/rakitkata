@@ -749,7 +749,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T003 Update README for RakitKata
 
 **Phase 1 — Design System Foundation**
-- [ ] T004 Install and configure Tailwind CSS v4
+- [x] T004 Install and configure Tailwind CSS v4
 - [ ] T005 Define design tokens
 - [ ] T006 Manrope typography and type scale
 - [ ] T007 Central site configuration
