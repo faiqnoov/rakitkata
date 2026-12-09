@@ -1,43 +1,26 @@
-# Astro Starter Kit: Minimal
+# RakitKata
 
-```sh
-pnpm create astro@latest -- --template minimal
-```
+Website for **RakitKata** — Technical Writing & Documentation Studio.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Requirements
 
-## 🚀 Project Structure
+- Node.js `>= 22.23.4`
+- pnpm
 
-Inside of your Astro project, you'll see the following folders and files:
+## Commands
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+| Command | Action |
+|---|---|
+| `pnpm install` | Install dependencies |
+| `pnpm astro dev --background` | Start local dev server in background mode |
+| `pnpm astro dev status` | Check background dev server status |
+| `pnpm astro dev logs` | View background dev server logs |
+| `pnpm astro dev stop` | Stop background dev server |
+| `pnpm check` | Run `astro check` type-checking |
+| `pnpm build` | Build production site to `dist/` |
+| `pnpm preview` | Preview production build locally |
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Project Documentation
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- [PLAN.md](./PLAN.md) — Project plan, design direction, architecture, and constraints
+- [TASKS.md](./TASKS.md) — Step-by-step implementation roadmap
