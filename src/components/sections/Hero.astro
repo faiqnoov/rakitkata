@@ -1,0 +1,100 @@
+---
+import Button from '../ui/Button.astro';
+import Container from '../ui/Container.astro';
+---
+
+<section class="py-16 sm:py-20 lg:py-24">
+  <Container>
+    <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+      <!-- Editorial copy column -->
+      <div class="lg:col-span-6">
+        <p
+          class="text-[length:var(--text-eyebrow)] leading-[var(--text-eyebrow--line-height)] font-semibold tracking-[var(--text-eyebrow--letter-spacing)] text-brand uppercase"
+        >
+          TECHNICAL WRITING &amp; DOCUMENTATION STUDIO
+        </p>
+
+        <h1
+          class="mt-4 text-[length:var(--text-display)] leading-[var(--text-display--line-height)] font-bold tracking-[var(--text-display--letter-spacing)] text-charcoal"
+        >
+          Informasi Kompleks. Dokumentasi yang Jelas.
+        </h1>
+
+        <p class="mt-6 max-w-xl text-base leading-relaxed text-charcoal/80 sm:text-lg">
+          Kami membantu bisnis menyusun informasi teknis dan proses operasional menjadi dokumentasi
+          yang terstruktur, mudah dipahami, dan siap digunakan.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <Button href="/contact/" variant="primary" size="lg">
+            Diskusikan Proyek
+          </Button>
+          <Button href="#layanan" variant="outline" size="lg">
+            Lihat Layanan
+          </Button>
+        </div>
+      </div>
+
+      <!-- Decorative documentation-inspired composition -->
+      <div class="lg:col-span-6" aria-hidden="true">
+        <div class="rounded-lg border border-charcoal/12 bg-surface/70 p-4 sm:p-6">
+          <!-- Document frame -->
+          <div class="rounded-md border border-charcoal/10 bg-white p-5 shadow-xs sm:p-6">
+            <div class="flex items-center justify-between border-b border-charcoal/10 pb-3">
+              <div class="flex items-center gap-2 text-xs font-semibold text-brand">
+                <span class="inline-block h-2 w-2 rounded-full bg-accent"></span>
+                <span>docs / api-reference.md</span>
+              </div>
+              <span class="rounded-sm bg-surface px-2 py-0.5 font-mono text-[11px] text-charcoal/70">
+                v1.0
+              </span>
+            </div>
+
+            <!-- Structured spec preview -->
+            <div class="mt-4 space-y-4">
+              <div>
+                <p class="font-mono text-[11px] font-semibold tracking-wider text-charcoal/60 uppercase">
+                  Endpoint
+                </p>
+                <div class="mt-1.5 flex items-center gap-2 rounded-sm bg-ivory px-3 py-2 font-mono text-xs text-charcoal">
+                  <span class="rounded-sm bg-brand px-1.5 py-0.5 text-[10px] font-semibold text-white">
+                    POST
+                  </span>
+                  <span class="truncate">/v1/documents/publish</span>
+                </div>
+              </div>
+
+              <div class="grid gap-3 sm:grid-cols-2">
+                <div class="rounded-sm border border-charcoal/10 bg-ivory/60 p-3">
+                  <p class="text-xs font-semibold text-charcoal">1. Struktur Informasi</p>
+                  <p class="mt-1 text-xs leading-relaxed text-charcoal/75">
+                    Hierarki topik, prasyarat, dan contoh payload yang konsisten.
+                  </p>
+                </div>
+                <div class="rounded-sm border border-charcoal/10 bg-ivory/60 p-3">
+                  <p class="text-xs font-semibold text-charcoal">2. Alur &amp; Validasi</p>
+                  <p class="mt-1 text-xs leading-relaxed text-charcoal/75">
+                    Kode status, skema error, dan langkah verifikasi tim teknis.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Mini process bar -->
+              <div class="border-t border-charcoal/10 pt-3">
+                <div class="flex items-center justify-between text-[11px] text-charcoal/70">
+                  <span>Discovery</span>
+                  <span>&rarr;</span>
+                  <span>Structure</span>
+                  <span>&rarr;</span>
+                  <span>Review</span>
+                  <span>&rarr;</span>
+                  <span class="font-semibold text-brand">Handover</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>
