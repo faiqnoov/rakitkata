@@ -1,0 +1,76 @@
+---
+import { ArrowLeft } from '@lucide/astro';
+import FinalCTA from '../components/sections/FinalCTA.astro';
+import Container from '../components/ui/Container.astro';
+import { formatDateId } from '../lib/utils';
+import BaseLayout from './BaseLayout.astro';
+
+export interface Props {
+  title: string;
+  description: string;
+  pubDate: Date;
+  updatedDate?: Date;
+  author: string;
+  tags?: string[];
+  image?: string;
+}
+
+const { title, description, pubDate, updatedDate, author, tags = [], image } = Astro.props;
+---
+
+<BaseLayout title={`${title} — Blog RakitKata`} description={description} image={image} ogType="article">
+  <article class="py-12 sm:py-16">
+    <Container>
+      <div class="max-w-[var(--container-prose)]">
+        <a
+          href="/blog/"
+          class="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-brand transition-colors hover:text-charcoal"
+        >
+          <ArrowLeft class="h-4 w-4" aria-hidden="true" />
+          <span>Kembali ke Blog</span>
+        </a>
+
+        <header class="mt-6 border-b border-charcoal/12 pb-6">
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-charcoal/75">
+            <span>Oleh <strong class="font-semibold text-charcoal">{author}</strong></span>
+            <time datetime={pubDate.toISOString()}>{formatDateId(pubDate)}</time>
+            {
+              updatedDate && (
+                <span>
+                  Diperbarui{' '}
+                  <time datetime={updatedDate.toISOString()}>{formatDateId(updatedDate)}</time>
+                </span>
+              )
+            }
+          </div>
+
+          <h1
+            class="mt-4 text-[length:var(--text-display)] leading-[var(--text-display--line-height)] font-bold tracking-[var(--text-display--letter-spacing)] text-charcoal"
+          >
+            {title}
+          </h1>
+
+          <p class="mt-4 text-base leading-relaxed text-charcoal/80 sm:text-lg">{description}</p>
+
+          {
+            tags.length > 0 && (
+              <ul class="mt-4 flex flex-wrap gap-2">
+                {tags.map((tag) => (
+                  <li class="rounded-sm bg-surface px-2.5 py-1 text-xs font-medium text-charcoal/85">
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            )
+          }
+        </header>
+
+        <div class="prose-rakitkata mt-8">
+          <slot />
+        </div>
+      </div>
+    </Container>
+  </article>
+
+  <FinalCTA />
+</BaseLayout>
