@@ -766,7 +766,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T016 Services Overview + ServiceCard
 - [x] T017 Documentation Showcase
 - [x] T018 Working Process
-- [ ] T019 Ideal Clients
+- [x] T019 Ideal Clients
 - [ ] T020 FAQ
 - [ ] T021 Final CTA
 - [ ] T022 Assemble homepage and metadata
