@@ -764,7 +764,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T014 Hero
 - [x] T015 Problem & Solution
 - [x] T016 Services Overview + ServiceCard
-- [ ] T017 Documentation Showcase
+- [x] T017 Documentation Showcase
 - [ ] T018 Working Process
 - [ ] T019 Ideal Clients
 - [ ] T020 FAQ
