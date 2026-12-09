@@ -754,7 +754,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T006 Manrope typography and type scale
 - [x] T007 Central site configuration
 - [x] T008 BaseLayout with SEO head
-- [ ] T009 Navbar with responsive navigation
+- [x] T009 Navbar with responsive navigation
 - [ ] T010 Footer
 - [ ] T011 Core UI primitives
 - [ ] T012 Lucide icons (on first need)
