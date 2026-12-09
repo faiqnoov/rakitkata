@@ -1,0 +1,20 @@
+---
+import { services } from '../../data/services';
+import Container from '../ui/Container.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import ServiceCard from '../ui/ServiceCard.astro';
+---
+
+<section id="layanan" class="border-t border-charcoal/10 py-16 sm:py-20">
+  <Container>
+    <SectionHeading
+      eyebrow="Layanan"
+      title="Tiga Fokus Layanan Dokumentasi"
+      intro="Kami menangani penyusunan dokumentasi produk perangkat lunak, referensi API untuk developer, serta SOP dan alur proses operasional bisnis."
+    />
+
+    <div class="mt-10 grid gap-6 lg:grid-cols-3">
+      {services.map((service) => <ServiceCard service={service} />)}
+    </div>
+  </Container>
+</section>

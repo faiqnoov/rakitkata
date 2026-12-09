@@ -763,7 +763,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T013 Homepage content data files
 - [x] T014 Hero
 - [x] T015 Problem & Solution
-- [ ] T016 Services Overview + ServiceCard
+- [x] T016 Services Overview + ServiceCard
 - [ ] T017 Documentation Showcase
 - [ ] T018 Working Process
 - [ ] T019 Ideal Clients
