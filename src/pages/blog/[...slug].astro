@@ -1,0 +1,44 @@
+---
+import { Image } from 'astro:assets';
+import { render, type CollectionEntry } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { getPublishedBlogPosts } from '../../lib/utils';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedBlogPosts();
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<ArticleLayout
+  title={post.data.title}
+  description={post.data.description}
+  pubDate={post.data.pubDate}
+  updatedDate={post.data.updatedDate}
+  author={post.data.author}
+  tags={post.data.tags}
+  image={post.data.coverImage?.src}
+>
+  {
+    post.data.coverImage && (
+      <figure class="mb-8">
+        <Image
+          src={post.data.coverImage}
+          alt={post.data.title}
+          class="h-auto w-full rounded-md border border-charcoal/10 object-cover"
+        />
+      </figure>
+    )
+  }
+  <Content />
+</ArticleLayout>

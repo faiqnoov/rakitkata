@@ -787,7 +787,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 **Phase 5 — Secondary Pages (P2)**
 - [x] T032 About page
 - [x] T033 ArticleLayout and Blog index
-- [ ] T034 Blog article page
+- [x] T034 Blog article page
 - [ ] T035 Blog launch content *(Conditional: D7)*
 - [ ] T036 Privacy page *(Conditional: D5/D9)*
 
