@@ -773,7 +773,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 
 **Phase 3 — Content Collections**
 - [x] T023 Blog and portfolio collections
-- [ ] T024 Content query helpers
+- [x] T024 Content query helpers
 - [ ] T025 Three illustrative portfolio samples
 
 **Phase 4 — Core Inner Pages (P1)**
