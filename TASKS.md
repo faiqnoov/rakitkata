@@ -752,7 +752,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T004 Install and configure Tailwind CSS v4
 - [x] T005 Define design tokens
 - [x] T006 Manrope typography and type scale
-- [ ] T007 Central site configuration
+- [x] T007 Central site configuration
 - [ ] T008 BaseLayout with SEO head
 - [ ] T009 Navbar with responsive navigation
 - [ ] T010 Footer
