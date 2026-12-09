@@ -1,0 +1,100 @@
+---
+import FinalCTA from '../components/sections/FinalCTA.astro';
+import Container from '../components/ui/Container.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const values = [
+  {
+    title: 'Clear (Jelas)',
+    description:
+      'Mengubah istilah dan alur teknis yang rumit menjadi penjelasan yang langsung dapat dipahami oleh pembaca.',
+  },
+  {
+    title: 'Structured (Terstruktur)',
+    description:
+      'Menyusun hierarki dokumen secara konsisten agar informasi mudah ditemukan dan dirawat seiring waktu.',
+  },
+  {
+    title: 'Thoughtful (Cermat)',
+    description:
+      'Memperhatikan konteks pembaca—baik pengguna akhir, developer, maupun tim operasional—sebelum menulis.',
+  },
+  {
+    title: 'Reliable (Andal)',
+    description:
+      'Mengutamakan akurasi teknis melalui validasi bersama tim klien sebelum dokumentasi diserahkan.',
+  },
+];
+---
+
+<BaseLayout
+  title="Tentang RakitKata — Technical Writing & Documentation Studio"
+  description="Mengenal RakitKata, studio penulisan teknis dan dokumentasi independen yang membantu bisnis membuat informasi teknis dan operasional lebih mudah dipahami dan dirawat."
+>
+  <section class="py-16 sm:py-20">
+    <Container>
+      <SectionHeading
+        as="h1"
+        eyebrow="Tentang Kami"
+        title="Studio Dokumentasi Independen untuk Informasi Teknis & Operasional"
+        intro="RakitKata adalah studio penulisan teknis dan dokumentasi spesialis yang membantu bisnis di Indonesia membuat informasi teknis dan operasional lebih mudah dipahami, digunakan, dan dirawat."
+      />
+
+      <!-- NEEDS CONFIRMATION: D11 — Add owner/studio background details only after confirmation. -->
+      <div class="mt-12 grid gap-10 lg:grid-cols-12">
+        <div class="space-y-4 text-base leading-relaxed text-charcoal/85 lg:col-span-7">
+          <h2 class="text-[length:var(--text-heading)] leading-[var(--text-heading--line-height)] font-bold tracking-[var(--text-heading--letter-spacing)] text-charcoal">
+            Mengapa RakitKata Ada
+          </h2>
+          <p>
+            Di banyak tim teknologi maupun operasional, pengetahuan penting sering tersebar di
+            percakapan chat, dokumen terpisah, atau hanya tersimpan di kepala individu tertentu.
+            Akibatnya, pengguna kesulitan memakai produk, developer lambat mengintegrasikan API, dan
+            anggota tim baru membutuhkan waktu lama untuk beradaptasi.
+          </p>
+          <p>
+            Sebagai studio independen yang berfokus khusus pada dokumentasi, kami bekerja berdampingan
+            dengan tim produk, engineering, dan operasional Anda untuk menata pengetahuan tersebut
+            menjadi dokumen yang rapi dan praktis.
+          </p>
+        </div>
+
+        <aside class="rounded-md border border-charcoal/12 bg-white p-6 lg:col-span-5">
+          <h2 class="text-sm font-semibold tracking-wider text-brand uppercase">Cara Kami Bekerja</h2>
+          <p class="mt-3 text-sm leading-relaxed text-charcoal/80">
+            Setiap proyek dimulai dengan memahami sistem dan pembacanya, dilanjutkan dengan
+            penyusunan struktur, penulisan serta validasi teknis bersama tim Anda, hingga serah
+            terima format akhir.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-4 text-sm font-semibold">
+            <a href="/services/" class="text-brand underline underline-offset-4 hover:text-charcoal">
+              Lihat Layanan
+            </a>
+            <a href="/portfolio/" class="text-brand underline underline-offset-4 hover:text-charcoal">
+              Lihat Contoh Karya
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="mt-16 border-t border-charcoal/10 pt-12">
+        <h2 class="text-[length:var(--text-heading)] leading-[var(--text-heading--line-height)] font-bold tracking-[var(--text-heading--letter-spacing)] text-charcoal">
+          Nilai yang Kami Pegang
+        </h2>
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {
+            values.map((value) => (
+              <article class="rounded-sm border border-charcoal/12 bg-white p-6">
+                <h3 class="text-base font-bold text-charcoal">{value.title}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-charcoal/80">{value.description}</p>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <FinalCTA />
+</BaseLayout>

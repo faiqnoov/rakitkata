@@ -785,7 +785,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T031 404 page
 
 **Phase 5 — Secondary Pages (P2)**
-- [ ] T032 About page
+- [x] T032 About page
 - [ ] T033 ArticleLayout and Blog index
 - [ ] T034 Blog article page
 - [ ] T035 Blog launch content *(Conditional: D7)*
