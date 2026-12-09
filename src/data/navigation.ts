@@ -5,7 +5,7 @@ export interface NavItem {
   enabled?: boolean;
 }
 
-// NEEDS CONFIRMATION: D7 — Set `includeBlogInNav` to `true` if blog is included at launch.
+// Confirmed D7: Blog is included in the initial release.
 export const includeBlogInNav = true;
 
 export const mainNavItems: NavItem[] = [

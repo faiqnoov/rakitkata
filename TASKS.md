@@ -788,7 +788,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T032 About page
 - [x] T033 ArticleLayout and Blog index
 - [x] T034 Blog article page
-- [ ] T035 Blog launch content *(Conditional: D7)*
+- [x] T035 Blog launch content *(Conditional: D7)*
 - [ ] T036 Privacy page *(Conditional: D5/D9)*
 
 **Phase 6 — SEO**
