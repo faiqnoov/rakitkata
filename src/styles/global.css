@@ -16,18 +16,51 @@
   --radius-sm: 0.5rem;
   --radius-md: 0.75rem;
   --radius-lg: 1rem;
+
+  /* Typographic scale & measure tokens (PLAN.md §6.3) */
+  --text-display: clamp(2.125rem, 1.65rem + 2.2vw, 3.375rem);
+  --text-display--line-height: 1.12;
+  --text-display--letter-spacing: -0.025em;
+
+  --text-heading: clamp(1.5rem, 1.25rem + 1.1vw, 2.125rem);
+  --text-heading--line-height: 1.2;
+  --text-heading--letter-spacing: -0.02em;
+
+  --text-subheading: clamp(1.125rem, 1.05rem + 0.35vw, 1.375rem);
+  --text-subheading--line-height: 1.35;
+  --text-subheading--letter-spacing: -0.01em;
+
+  --text-body: 1rem;
+  --text-body--line-height: 1.7;
+
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1.4;
+  --text-eyebrow--letter-spacing: 0.12em;
+
+  --text-meta: 0.875rem;
+  --text-meta--line-height: 1.5;
+
+  --container-prose: 68ch;
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
   html {
     background-color: var(--color-ivory);
     color: var(--color-charcoal);
+    font-family: var(--font-sans);
     scroll-behavior: smooth;
   }
 
   body {
     background-color: var(--color-ivory);
     color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
     min-height: 100dvh;
     -webkit-font-smoothing: antialiased;
   }
