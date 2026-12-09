@@ -760,7 +760,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T012 Lucide icons (on first need)
 
 **Phase 2 — Homepage (P0)**
-- [ ] T013 Homepage content data files
+- [x] T013 Homepage content data files
 - [ ] T014 Hero
 - [ ] T015 Problem & Solution
 - [ ] T016 Services Overview + ServiceCard
