@@ -769,7 +769,7 @@ Not required for launch. Each requires an explicit owner decision before work be
 - [x] T019 Ideal Clients
 - [x] T020 FAQ
 - [x] T021 Final CTA
-- [ ] T022 Assemble homepage and metadata
+- [x] T022 Assemble homepage and metadata
 
 **Phase 3 — Content Collections**
 - [ ] T023 Blog and portfolio collections
